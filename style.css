@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+}
+
+main {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#video {
+    height: 70vh;
+    margin: 10px;
+}
+
+.close {
+    opacity: 0;
+    visibility: 0;
+    pointer-events: none;
+}
+
+.declaration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 2px;
+    z-index: 3;
+}
+
+.result {
+    position: absolute;
+    text-align: center;
+}
+
+#image {
+    z-index: 1;
+}
+
+.btn-container {
+    margin: 10px;   
+}
+
+button {
+    margin: 5px;
+    
+}
+
+#yesOption {
+    transition: .5s; 
+}
